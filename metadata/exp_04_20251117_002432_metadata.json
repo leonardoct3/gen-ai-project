@@ -1,0 +1,13 @@
+{
+  "prompt": "Futuristic cyberpunk cityscape at night, neon lights, flying cars, towering skyscrapers with holographic displays, rain reflections, concept art",
+  "negative_prompt": "daylight, rural, historical, low detail",
+  "num_inference_steps": 20,
+  "guidance_scale": 8.0,
+  "seed": 789,
+  "width": 512,
+  "height": 512,
+  "scheduler": "euler",
+  "model_id": "runwayml/stable-diffusion-v1-5",
+  "timestamp": "2025-11-17T00:20:20.770987",
+  "device": "cuda"
+}

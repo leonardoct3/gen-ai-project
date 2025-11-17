@@ -1,0 +1,13 @@
+{
+  "prompt": "A mystical floating castle in the clouds, surrounded by flying dragons, magical aurora lights, fantasy art style, dramatic lighting, ethereal atmosphere",
+  "negative_prompt": "realistic, photography, modern, ugly, distorted",
+  "num_inference_steps": 30,
+  "guidance_scale": 9.0,
+  "seed": 123,
+  "width": 512,
+  "height": 512,
+  "scheduler": "ddim",
+  "model_id": "runwayml/stable-diffusion-v1-5",
+  "timestamp": "2025-11-17T00:08:44.009623",
+  "device": "cuda"
+}

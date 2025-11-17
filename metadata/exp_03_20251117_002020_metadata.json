@@ -1,0 +1,13 @@
+{
+  "prompt": "Portrait of a wise elderly wizard with long silver beard, wearing ornate robes, holding a glowing crystal, studio lighting, renaissance painting style",
+  "negative_prompt": "photograph, realistic, modern clothing, young",
+  "num_inference_steps": 25,
+  "guidance_scale": 6.0,
+  "seed": 456,
+  "width": 512,
+  "height": 512,
+  "scheduler": "dpm",
+  "model_id": "runwayml/stable-diffusion-v1-5",
+  "timestamp": "2025-11-17T00:15:04.892961",
+  "device": "cuda"
+}

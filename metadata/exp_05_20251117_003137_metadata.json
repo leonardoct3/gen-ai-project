@@ -1,0 +1,13 @@
+{
+  "prompt": "Close-up macro photography of a dewdrop on a flower petal, with tiny insects, morning light, crystal clear water reflection, nature documentary style",
+  "negative_prompt": "artificial, synthetic, cartoon, low resolution",
+  "num_inference_steps": 35,
+  "guidance_scale": 7.0,
+  "seed": 999,
+  "width": 512,
+  "height": 512,
+  "scheduler": "dpm",
+  "model_id": "runwayml/stable-diffusion-v1-5",
+  "timestamp": "2025-11-17T00:24:32.853544",
+  "device": "cuda"
+}
